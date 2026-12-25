@@ -1,0 +1,10 @@
+.build/
+.runtime/
+.DS_Store
+*.iconset/
+design/logos/
+design/rendered_*.png
+design/preview.html
+
+__pycache__/
+*.pyc
